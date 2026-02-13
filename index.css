@@ -1,0 +1,130 @@
+*,
+::before,
+::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #1e293b;
+    color: white; 
+}
+
+
+#container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem; 
+    padding: 2rem;
+}
+
+
+.main-img {
+    max-width: 400px;
+    width: 100%;
+}
+
+#coin-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    background-color: #334155; 
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 500px; 
+}
+
+#coin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.coin-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.coin-input-container label {
+    font-weight: 700;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.coin-input {
+    font-size: 1rem;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid #94a3b8;
+    outline: none;
+    background-color: #f8fafc;
+}
+
+.coin-input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
+}
+
+#form-btn {
+    font-size: 1.25rem;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+#form-btn:hover {
+    background-color: #7c3aed; /* Color un poco más oscuro al pasar el mouse */
+}
+
+#coin-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #475569;
+}
+
+.price {
+    font-weight: 700;
+    color: #a78bfa; 
+}
+
+@media (max-width: 900px) {
+    #container {
+        flex-direction: column; 
+        height: auto; 
+        padding: 4rem 1rem;
+    }
+
+    .main-img {
+        max-width: 200px; 
+        margin-bottom: 2rem;
+    }
+}
+.loader {
+  border: 16px solid #f3f3f3; /* Light grey */
+  border-top: 16px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
